@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文科生实习生职场工具大全</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">📚</span>
+        <span>文科生工具大全</span>
+      </a>
+      <div class="nav-links">
+        <span class="nav-badge">每周更新</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== 英雄区域 ========== -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>文科生实习生<br>职场工具大全</h1>
+      <p class="hero-desc">
+        精选 GitHub 上最适合文科背景实习生的开源工具——写作、设计、数据分析、效率自动化，无需编程基础也能上手。
+      </p>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-item">
+          <span class="stat-num">--</span>
+          <span class="stat-label">精选项目</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">--</span>
+          <span class="stat-label">工具分类</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">📅</span>
+          <span class="stat-label">每周更新</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card card1">📝 写作工具</div>
+      <div class="hero-card card2">🎨 设计工具</div>
+      <div class="hero-card card3">📊 数据分析</div>
+      <div class="hero-card card4">⚡ 效率自动化</div>
+      <div class="hero-card card5">🤖 AI 助手</div>
+      <div class="hero-card card6">📋 项目管理</div>
+    </div>
+  </header>
+
+  <!-- ========== 搜索 & 筛选 ========== -->
+  <section class="toolbar" id="toolbar">
+    <div class="toolbar-inner">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="搜索工具名称、描述、标签..."
+          autocomplete="off"
+        />
+        <button class="search-clear" id="searchClear" style="display:none">✕</button>
+      </div>
+      <div class="filter-group" id="categoryFilters">
+        <button class="filter-btn active" data-category="">全部</button>
+      </div>
+      <div class="sort-group">
+        <select id="sortSelect">
+          <option value="score">综合推荐</option>
+          <option value="stars">Stars 最多</option>
+          <option value="updated">最近更新</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 项目列表 ========== -->
+  <main class="project-grid" id="projectGrid">
+    <!-- 骨架屏 -->
+    <div class="skeleton" style="height:220px"></div>
+    <div class="skeleton" style="height:220px"></div>
+    <div class="skeleton" style="height:220px"></div>
+    <div class="skeleton" style="height:220px"></div>
+    <div class="skeleton" style="height:220px"></div>
+    <div class="skeleton" style="height:220px"></div>
+  </main>
+
+  <!-- ========== 空状态 ========== -->
+  <div class="empty-state" id="emptyState" style="display:none">
+    <div class="empty-icon">🔍</div>
+    <h3>没有找到匹配的工具</h3>
+    <p>试试换个关键词，或者清除筛选条件</p>
+  </div>
+
+  <!-- ========== 加载更多 ========== -->
+  <div class="load-more" id="loadMore" style="display:none">
+    <button class="btn-load" id="loadMoreBtn">加载更多</button>
+  </div>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>数据来源：<a href="https://github.com" target="_blank">GitHub</a> · 每周自动更新</p>
+      <p>Made with ❤️ for Liberal Arts Interns</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
